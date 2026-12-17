@@ -15,6 +15,11 @@
 | [data/ai-api-and-subscription-2026.md](data/ai-api-and-subscription-2026.md) | DeepSeek-V4.1-Flash-1214 off-peak pricing, real 2.64B token bill (¥129.88 vs ¥546), GPT-6.3 Astra API/Plus comparison, Anthropic-compatible endpoint setup | `2026-12-15` | [DeepSeek-V4.1-Flash 成本对比](https://gkmix.com/deepseek-v4-1-flash-1214-cost-comparison/) · [GPT-6.3 Astra 指南](https://gkmix.com/gpt-6-3-astra-plus-guide/) |
 | [data/vps-pricing-and-routing-2026.md](data/vps-pricing-and-routing-2026.md) | 9 mainstream VPS providers (Hong Kong, US West CN2 GIA, US Budget, China Cloud) baseline pricing & routing notes | `2026-12-09` | [VPS 每日实时价格表](https://gkmix.com/vps-deals/) · [VPS 选购指南](https://gkmix.com/vps-buying-guide/) |
 
+## Interactive Free Tools (No Login Required)
+
+- **AI Subscription & DeepSeek Off-Peak Cost Calculator**: [gkmix.com/ai-cost-calculator/](https://gkmix.com/ai-cost-calculator/) — interactive monthly/annual estimator comparing DeepSeek-V4.1-Flash off-peak/cache pricing, OpenAI GPT-6.3 Astra API, ChatGPT Plus (`$20/mo`), and fixed-fee coding plans, including a one-click preset reproducing the real 2.64B-token bill.
+- **AI Region & Exit Environment Self-Check**: [gkmix.com/ai-region-check/](https://gkmix.com/ai-region-check/) — zero-logging edge-header check showing current exit country, Cloudflare POP, timezone consistency, and regional eligibility across ChatGPT, Claude, Google Antigravity, and DeepSeek.
+
 ---
 
 ## Quick Snapshot (2026-12)
